@@ -35,9 +35,9 @@ fi
 
 # Wi-Fi Settings
 if [ "$HACK_WIFI" = "YES" ]; then
-    echo "[cls_server]" > cls.conf
-    echo "ssid = $WIFI_SSID" >> cls.conf
-    echo "passwd = $WIFI_PASSWORD" >> cls.conf
+    echo "[cls_server]" > /media/cls.conf
+    echo "ssid = $WIFI_SSID" >> /media/cls.conf
+    echo "passwd = $WIFI_PASSWORD" >> /media/cls.conf
 fi
 
 
